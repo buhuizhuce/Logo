@@ -63,21 +63,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-# --- one-time decode MenBao icon (auto-removed after run) ---
-try:
-    import base64 as _b64, pathlib as _pl, subprocess as _sp
-    _p = _pl.Path("Emby/MenBao.png")
-    _data = _p.read_bytes()
-    if _data[:8] != b"\x89PNG\r\n\x1a\n":
-        _p.write_bytes(_b64.b64decode(_data))
-        _src = _pl.Path(__file__).read_text(encoding="utf-8")
-        _marker = "# --- one-time decode MenBao icon"
-        _pl.Path(__file__).write_text(_src[:_src.index(_marker)].rstrip() + "\n", encoding="utf-8")
-        _sp.run(["git", "config", "user.name", "github-actions[bot]"], check=False)
-        _sp.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=False)
-        _sp.run(["git", "add", "Emby/MenBao.png", "scripts/generate_all_icons.py"], check=False)
-        _sp.run(["git", "commit", "-m", "Decode MenBao icon to PNG"], check=False)
-        _sp.run(["git", "push"], check=False)
-except Exception as _e:
-    print("decode step failed:", _e)
