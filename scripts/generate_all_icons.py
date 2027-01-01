@@ -63,25 +63,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-# --- one-time decode GuangYing icons (auto-removed after run) ---
-try:
-    import base64 as _b64, pathlib as _pl, subprocess as _sp
-    _changed = False
-    for _name in ("GuangYing", "GuangYing1"):
-        _p = _pl.Path(f"Emby/{_name}.png")
-        _data = _p.read_bytes()
-        if _data[:8] != b"\x89PNG\r\n\x1a\n":
-            _p.write_bytes(_b64.b64decode(_data))
-            _changed = True
-    if _changed:
-        _src = _pl.Path(__file__).read_text(encoding="utf-8")
-        _marker = "# --- one-time decode GuangYing icons"
-        _pl.Path(__file__).write_text(_src[:_src.index(_marker)].rstrip() + "\n", encoding="utf-8")
-        _sp.run(["git", "config", "user.name", "github-actions[bot]"], check=False)
-        _sp.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=False)
-        _sp.run(["git", "add", "Emby/GuangYing.png", "Emby/GuangYing1.png", "scripts/generate_all_icons.py"], check=False)
-        _sp.run(["git", "commit", "-m", "Decode GuangYing icons to PNG"], check=False)
-        _sp.run(["git", "push"], check=False)
-except Exception as _e:
-    print("decode step failed:", _e)
