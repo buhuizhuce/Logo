@@ -60,6 +60,20 @@ def main():
 
     print("已生成 All_Icons.json")
 
+    # 生成图标汇总图 overview.png（缩略图 + 名称 + 文件夹分组）
+    try:
+        try:
+            import generate_overview
+        except ImportError:
+            import subprocess
+            import sys
+            subprocess.check_call(
+                [sys.executable, "-m", "pip", "install", "--quiet", "Pillow"])
+            import generate_overview
+        generate_overview.main()
+    except Exception as e:
+        print(f"生成 overview.png 失败（不影响 JSON 生成）: {e}")
+
 
 if __name__ == "__main__":
     main()
