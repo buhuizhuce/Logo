@@ -10,11 +10,17 @@ def generate_icons_for_folder(folder):
     folder_path = folder
     icons = []
 
+    # 同名图标（如 CCB.png 与 CCB.jpg）只保留一个，优先 PNG
+    by_name = {}
     for filename in sorted(os.listdir(folder_path)):
         if filename.lower().endswith((".png", ".jpg", ".jpeg")):
             name = os.path.splitext(filename)[0]
-            url = f"{BASE_URL}/{folder}/{filename}"
-            icons.append({"name": name, "url": url})
+            if name not in by_name or filename.lower().endswith(".png"):
+                by_name[name] = filename
+
+    for name in sorted(by_name):
+        url = f"{BASE_URL}/{folder}/{by_name[name]}"
+        icons.append({"name": name, "url": url})
 
     return icons
 
