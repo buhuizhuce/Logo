@@ -3,6 +3,10 @@
   "description": "Apple 图标索引，自动生成 by 🏄🏻‍♂️ Frank",
   "icons": [
     {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple.png"
+    },
+    {
       "name": "Apple App Store Connect",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple App Store Connect.png"
     },
