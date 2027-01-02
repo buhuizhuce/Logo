@@ -77,3 +77,36 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# --- one-time convert JPG icons to PNG (auto-removed after run) ---
+try:
+    import base64 as _b64, pathlib as _pl, subprocess as _sp
+    try:
+        from PIL import Image as _Image
+    except ImportError:
+        import sys as _sys
+        _sp.check_call([_sys.executable, "-m", "pip", "install", "--quiet", "Pillow"])
+        from PIL import Image as _Image
+    _targets = ["Bank&Finance/BOC3", "Bank&Finance/CITIC1", "Bank&Finance/ICBC3",
+                "Bank&Finance/PSBC1", "Other/China Mobile1", "Other/Powerchina",
+                "Other/Quicker"]
+    _changed = False
+    for _base in _targets:
+        _jpg, _png = _pl.Path(_base + ".jpg"), _pl.Path(_base + ".png")
+        if _png.exists() and _png.read_bytes()[:8] != b"\x89PNG\r\n\x1a\n":
+            _png.write_bytes(_b64.b64decode(_png.read_bytes())); _changed = True
+        elif _jpg.exists() and not _png.exists():
+            _Image.open(_jpg).save(_png); _changed = True
+        if _jpg.exists() and _png.exists():
+            _jpg.unlink(); _changed = True
+    if _changed:
+        _src = _pl.Path(__file__).read_text(encoding="utf-8")
+        _marker = "# --- one-time convert JPG icons"
+        _pl.Path(__file__).write_text(_src[:_src.index(_marker)].rstrip() + "\n", encoding="utf-8")
+        _sp.run(["git", "config", "user.name", "github-actions[bot]"], check=False)
+        _sp.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=False)
+        _sp.run(["git", "add", "-A", "Bank&Finance", "Other", "scripts/generate_all_icons.py"], check=False)
+        _sp.run(["git", "commit", "-m", "Convert JPG icons to PNG, remove JPGs"], check=False)
+        _sp.run(["git", "push"], check=False)
+except Exception as _e:
+    print("convert step failed:", _e)
