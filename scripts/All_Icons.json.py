@@ -14,8 +14,8 @@ def generate_all_icons_json(root_dir, output_file):
             continue
 
         for filename in sorted(os.listdir(folder_path)):
-            if filename.lower().endswith(".png"):
-                name = filename[:-4]  # 去掉 .png
+            if filename.lower().endswith((".png", ".jpg", ".jpeg")):
+                name = os.path.splitext(filename)[0]  # 去掉 .png
                 url = f"{base_url}/{folder}/{filename}"
                 icons.append({
                     "name": name,
