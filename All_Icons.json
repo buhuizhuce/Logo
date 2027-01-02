@@ -143,12 +143,12 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Find Devices.png"
     },
     {
-      "name": "Apple Find My Friends",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Find My Friends.png"
-    },
-    {
       "name": "Apple Find My",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Find My.png"
+    },
+    {
+      "name": "Apple Find My Friends",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Find My Friends.png"
     },
     {
       "name": "Apple Fitness",
@@ -191,12 +191,12 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Messages.png"
     },
     {
-      "name": "Apple Music Classical",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Music Classical.png"
-    },
-    {
       "name": "Apple Music",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Music.png"
+    },
+    {
+      "name": "Apple Music Classical",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Music Classical.png"
     },
     {
       "name": "Apple News",
@@ -291,12 +291,12 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Wallet.png"
     },
     {
-      "name": "Apple Watch Faces&Widgets",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Watch Faces&Widgets.png"
-    },
-    {
       "name": "Apple Watch",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Watch.png"
+    },
+    {
+      "name": "Apple Watch Faces&Widgets",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Apple/Apple Watch Faces&Widgets.png"
     },
     {
       "name": "Apple Weather",
@@ -323,6 +323,10 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/ABC.png"
     },
     {
+      "name": "Alipay",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/Alipay.png"
+    },
+    {
       "name": "Alipay-MYHB",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/Alipay-MYHB.png"
     },
@@ -347,10 +351,6 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/Alipay-YEB1.png"
     },
     {
-      "name": "Alipay",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/Alipay.png"
-    },
-    {
       "name": "AlipayHK",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/AlipayHK.png"
     },
@@ -367,6 +367,10 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOB.png"
     },
     {
+      "name": "BOC",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOC.png"
+    },
+    {
       "name": "BOC HK",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOC HK.png"
     },
@@ -375,32 +379,24 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOC MO.png"
     },
     {
-      "name": "BOC",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOC.png"
-    },
-    {
       "name": "BOC3",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOC3.jpg"
-    },
-    {
-      "name": "BOCOM HK",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOCOM HK.png"
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOC3.png"
     },
     {
       "name": "BOCOM",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOCOM.png"
     },
     {
-      "name": "CCB HK&MO",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CCB HK&MO.png"
-    },
-    {
-      "name": "CCB",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CCB.jpg"
+      "name": "BOCOM HK",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/BOCOM HK.png"
     },
     {
       "name": "CCB",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CCB.png"
+    },
+    {
+      "name": "CCB HK&MO",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CCB HK&MO.png"
     },
     {
       "name": "CCB1",
@@ -411,24 +407,24 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CEB.png"
     },
     {
-      "name": "CGB MO",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CGB MO.png"
-    },
-    {
       "name": "CGB",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CGB.png"
+    },
+    {
+      "name": "CGB MO",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CGB MO.png"
     },
     {
       "name": "CGB1",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CGB1.png"
     },
     {
-      "name": "CIB HK",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CIB HK.png"
-    },
-    {
       "name": "CIB",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CIB.png"
+    },
+    {
+      "name": "CIB HK",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CIB HK.png"
     },
     {
       "name": "CITI",
@@ -440,7 +436,7 @@
     },
     {
       "name": "CITIC1",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CITIC1.jpg"
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/CITIC1.png"
     },
     {
       "name": "CITIC2",
@@ -525,10 +521,6 @@
     {
       "name": "ICBC2",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/ICBC2.png"
-    },
-    {
-      "name": "ICBC3",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/ICBC3.jpg"
     },
     {
       "name": "ICBC3",
@@ -620,7 +612,7 @@
     },
     {
       "name": "PSBC1",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/PSBC1.jpg"
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/PSBC1.png"
     },
     {
       "name": "PandaRemit",
@@ -651,24 +643,24 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/SCB HK.png"
     },
     {
-      "name": "SPDB HK",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/SPDB HK.png"
-    },
-    {
       "name": "SPDB",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/SPDB.png"
+    },
+    {
+      "name": "SPDB HK",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/SPDB HK.png"
     },
     {
       "name": "SPDB1",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/SPDB1.png"
     },
     {
-      "name": "Snowball Finance",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/Snowball Finance.png"
-    },
-    {
       "name": "Snowball",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/Snowball.png"
+    },
+    {
+      "name": "Snowball Finance",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Bank&Finance/Snowball Finance.png"
     },
     {
       "name": "WeBank",
@@ -2235,6 +2227,10 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/GoTrends for Google Trends.png"
     },
     {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Google.png"
+    },
+    {
       "name": "Google Assistant",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Google Assistant.png"
     },
@@ -2331,12 +2327,12 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Google Voice.png"
     },
     {
-      "name": "Google",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Google.png"
-    },
-    {
       "name": "Wear OS by Google",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Wear OS by Google.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/YouTube.png"
     },
     {
       "name": "YouTube Kids",
@@ -2353,10 +2349,6 @@
     {
       "name": "YouTube TV",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/YouTube TV.png"
-    },
-    {
-      "name": "YouTube",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/YouTube.png"
     },
     {
       "name": "Link to Windows",
@@ -2503,12 +2495,12 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Amap.png"
     },
     {
-      "name": "Amazon Prime Video",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Amazon Prime Video.png"
-    },
-    {
       "name": "Amazon",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Amazon.png"
+    },
+    {
+      "name": "Amazon Prime Video",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Amazon Prime Video.png"
     },
     {
       "name": "Aqara Home",
@@ -2612,7 +2604,7 @@
     },
     {
       "name": "China Mobile1",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/China Mobile1.jpg"
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/China Mobile1.png"
     },
     {
       "name": "China Telecom",
@@ -2783,6 +2775,10 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/IIVA.png"
     },
     {
+      "name": "IKEA",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/IKEA.png"
+    },
+    {
       "name": "IKEA CN",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/IKEA CN.png"
     },
@@ -2793,10 +2789,6 @@
     {
       "name": "IKEA Home smart1",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/IKEA Home smart1.png"
-    },
-    {
-      "name": "IKEA",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/IKEA.png"
     },
     {
       "name": "IMDb",
@@ -2815,12 +2807,12 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Infuse.png"
     },
     {
-      "name": "JD Daojia",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/JD Daojia.png"
-    },
-    {
       "name": "JD",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/JD.png"
+    },
+    {
+      "name": "JD Daojia",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/JD Daojia.png"
     },
     {
       "name": "JD_1",
@@ -2835,16 +2827,16 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Jinkaodian.png"
     },
     {
+      "name": "KFC",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/KFC.png"
+    },
+    {
       "name": "KFC 1",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/KFC 1.png"
     },
     {
       "name": "KFC US",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/KFC US.png"
-    },
-    {
-      "name": "KFC",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/KFC.png"
     },
     {
       "name": "Keep",
@@ -2919,16 +2911,20 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/McDonald’s.png"
     },
     {
-      "name": "Meituan Waimai",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Meituan Waimai.png"
-    },
-    {
       "name": "Meituan",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Meituan.png"
     },
     {
+      "name": "Meituan Waimai",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Meituan Waimai.png"
+    },
+    {
       "name": "Messenger",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Messenger.png"
+    },
+    {
+      "name": "Mi",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Mi.png"
     },
     {
       "name": "Mi Fitness",
@@ -2941,10 +2937,6 @@
     {
       "name": "Mi Youpin",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Mi Youpin.png"
-    },
-    {
-      "name": "Mi",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Mi.png"
     },
     {
       "name": "MoneyWiz",
@@ -2991,16 +2983,16 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Nexitally.PNG"
     },
     {
+      "name": "Nike",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Nike.png"
+    },
+    {
       "name": "Nike Run Club",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Nike Run Club.png"
     },
     {
       "name": "Nike Training Club",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Nike Training Club.png"
-    },
-    {
-      "name": "Nike",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Nike.png"
     },
     {
       "name": "Notability",
@@ -3080,7 +3072,7 @@
     },
     {
       "name": "Powerchina",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Powerchina.jpg"
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Powerchina.png"
     },
     {
       "name": "Proton Calendar",
@@ -3103,6 +3095,10 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Pupumall.png"
     },
     {
+      "name": "QQ",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/QQ.png"
+    },
+    {
       "name": "QQ Mail",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/QQ Mail.png"
     },
@@ -3119,10 +3115,6 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/QQ browser.png"
     },
     {
-      "name": "QQ",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/QQ.png"
-    },
-    {
       "name": "Quantumult X",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Quantumult X.png"
     },
@@ -3132,19 +3124,15 @@
     },
     {
       "name": "Quicker",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Quicker.jpg"
-    },
-    {
-      "name": "Quicker",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Quicker.png"
-    },
-    {
-      "name": "Qunar Pro",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Qunar Pro.png"
     },
     {
       "name": "Qunar",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Qunar.png"
+    },
+    {
+      "name": "Qunar Pro",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Qunar Pro.png"
     },
     {
       "name": "Qzone",
@@ -3203,16 +3191,16 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Sspai.png"
     },
     {
+      "name": "Starbucks",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Starbucks.png"
+    },
+    {
       "name": "Starbucks Hong Kong",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Starbucks Hong Kong.png"
     },
     {
       "name": "Starbucks Secret Menu Drinks +",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Starbucks Secret Menu Drinks +.png"
-    },
-    {
-      "name": "Starbucks",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/Starbucks.png"
     },
     {
       "name": "Stay for Safari",
@@ -3447,12 +3435,12 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/aTrust-iOS-512x512.png"
     },
     {
-      "name": "adidas CONFIRMED",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/adidas CONFIRMED.png"
-    },
-    {
       "name": "adidas",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/adidas.png"
+    },
+    {
+      "name": "adidas CONFIRMED",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Other/adidas CONFIRMED.png"
     },
     {
       "name": "eBay",

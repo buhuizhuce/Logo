@@ -23,6 +23,10 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/GoTrends for Google Trends.png"
     },
     {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Google.png"
+    },
+    {
       "name": "Google Assistant",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Google Assistant.png"
     },
@@ -119,12 +123,12 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Google Voice.png"
     },
     {
-      "name": "Google",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Google.png"
-    },
-    {
       "name": "Wear OS by Google",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/Wear OS by Google.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/YouTube.png"
     },
     {
       "name": "YouTube Kids",
@@ -141,10 +145,6 @@
     {
       "name": "YouTube TV",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/YouTube TV.png"
-    },
-    {
-      "name": "YouTube",
-      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Google/YouTube.png"
     }
   ]
 }
