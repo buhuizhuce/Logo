@@ -15,10 +15,10 @@ IGNORE_DIRS = {".github", "scripts"}
 IMAGE_EXTS = (".png", ".jpg", ".jpeg")
 OUTPUT = "overview.png"
 
-COLS = 16
-CELL_W = 110
-CELL_H = 124
-THUMB = 84
+COLS = 12
+CELL_W = 150
+CELL_H = 168
+THUMB = 116
 PADDING = 36
 HEADER_H = 72
 TITLE_H = 110
@@ -94,7 +94,7 @@ def render(groups):
     draw = ImageDraw.Draw(img)
     title_font = load_font(FONT_BOLD_CANDIDATES, 40)
     section_font = load_font(FONT_BOLD_CANDIDATES, 30)
-    name_font = load_font(FONT_CANDIDATES, 13)
+    name_font = load_font(FONT_CANDIDATES, 16)
 
     draw.text((PADDING, 34), "Logo Icons", font=title_font, fill=TITLE_COLOR)
     draw.text(
@@ -126,7 +126,7 @@ def render(groups):
             lines = wrap_name(draw, name, name_font, CELL_W - 8)
             for i, line in enumerate(lines):
                 tw = draw.textlength(line, font=name_font)
-                draw.text((cx + (CELL_W - tw) / 2, cy + THUMB + 6 + i * 16),
+                draw.text((cx + (CELL_W - tw) / 2, cy + THUMB + 8 + i * 20),
                           line, font=name_font, fill=NAME_COLOR)
         y += ((len(icons) + COLS - 1) // COLS) * CELL_H + 16
 
