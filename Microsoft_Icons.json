@@ -7,6 +7,10 @@
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Microsoft/Link to Windows.png"
     },
     {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Microsoft/Microsoft.png"
+    },
+    {
       "name": "Microsoft 365",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Microsoft/Microsoft 365.png"
     },
@@ -69,6 +73,18 @@
     {
       "name": "Microsoft Word",
       "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Microsoft/Microsoft Word.png"
+    },
+    {
+      "name": "Microsoft1",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Microsoft/Microsoft1.png"
+    },
+    {
+      "name": "MicrosoftStore",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Microsoft/MicrosoftStore.png"
+    },
+    {
+      "name": "MicrosoftStore1",
+      "url": "https://raw.githubusercontent.com/buhuizhuce/Logo/refs/heads/main/Microsoft/MicrosoftStore1.png"
     }
   ]
 }
