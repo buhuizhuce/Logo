@@ -11,8 +11,8 @@ def generate_icons_for_folder(folder):
     icons = []
 
     for filename in sorted(os.listdir(folder_path)):
-        if filename.lower().endswith(".png"):
-            name = filename[:-4]
+        if filename.lower().endswith((".png", ".jpg", ".jpeg")):
+            name = os.path.splitext(filename)[0]
             url = f"{BASE_URL}/{folder}/{filename}"
             icons.append({"name": name, "url": url})
 
